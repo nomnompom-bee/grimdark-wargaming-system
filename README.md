@@ -34,5 +34,4 @@ Features
 
 
 Development roadmap
-Terrain tools, deployment zones, tactical overlays, assisted combat and optional AI opponents.
-Abbreviated preview of the downloadable README.
+Terrain tools, deployment zones, tactical overlays, assisted combat.
