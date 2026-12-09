@@ -12,25 +12,25 @@ A community fan project designed to make miniature wargaming more accessible thr
 This system is built around manual play. Players make tactical decisions, roll dice and resolve rules themselves; the system provides tools to organise armies and manage the battlefield.
 
 Features
-New Recruit army importing
+- New Recruit army importing
 
-Individual model datasheets
+- Individual model datasheets
 
-Colour-coded Squad Manager
+- Colour-coded Squad Manager
 
-Persistent artwork library
+- Persistent artwork library
 
-Faction Compendiums
+- Faction Compendiums
 
-Objective Control
+- Objective Control
 
-Randomised mission cards
+- Randomised mission cards
 
-Beginner Handbook
+- Beginner Handbook
 
-Faction & Chapter Journals
+- Faction & Chapter Journals
 
-Clickable stratagems
+- Clickable stratagems
 
 
 Development roadmap
