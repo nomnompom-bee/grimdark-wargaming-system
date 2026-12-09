@@ -77,11 +77,6 @@ This project is in early alpha. Bugs, incomplete functionality and interface iss
 
 When reporting a bug, include your Foundry build, system version, steps to reproduce, screenshots and relevant console errors. Remove private information before sharing logs or roster files.
 
-## Development transparency
-
-AI-assisted development has been used to make the project workload more manageable, including coding, documentation and testing assistance. The project is iteratively designed and refined through user feedback.
-
-Automated regression tests are included in the package and can be run with `node --test tests/*.test.mjs` using Node.js 22 or later. Automated tests do not guarantee compatibility with a live Foundry installation or every possible roster export.
 
 ## Disclaimer and credits
 
