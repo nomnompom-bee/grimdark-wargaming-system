@@ -2,36 +2,37 @@
 Unofficial Warhammer 40K tabletop system for Foundry VTT
 Warhammer 40K for Foundry VTT
 
-v0.1.26
-Foundry V14
-Early Alpha
-11th Edition
+v0.1.26 – First Public Alpha
+The first public alpha of an unofficial Warhammer 40K tabletop system for Foundry VTT.
 
-A community fan project designed to make miniature wargaming more accessible through Foundry Virtual Tabletop. The aim is to preserve the traditional tabletop experience while reducing repetitive preparation and bookkeeping, helping newcomers learn the game and allowing existing players to enjoy remote battles with friends.
-
-This system is built around manual play. Players make tactical decisions, roll dice and resolve rules themselves; the system provides tools to organise armies and manage the battlefield.
-
+Designed to preserve the traditional tabletop experience while making remote play, army preparation and battlefield management more accessible.
 Features
-- New Recruit army importing
-
-- Individual model datasheets
-
+- New Recruit roster importing
+- Individual model datasheets and HP tracking
 - Colour-coded Squad Manager
-
-- Persistent artwork library
-
+- Objective Control and team management
+- Round, oval and rectangular miniature footprints
+- Base-to-base measurements
+- Persistent Artwork Library
 - Faction Compendiums
-
-- Objective Control
-
 - Randomised mission cards
+- Beginner Handbook and 36 faction journals
+- Phase-filtered stratagems and chat references
+Starter Content
+- Space Marines – 495 pts
+- Black Templars – 700 pts
+- Orks – 545 pts
+- Tyranids – 560 pts
+Install the example armies through the Actors sidebar. These are demonstration rosters, not equally balanced competitive armies.
+Installation
+Requires Foundry VTT V14, Build 371.
 
-- Beginner Handbook
+Open Game Systems → Install System and paste the following manifest URL:
 
-- Faction & Chapter Journals
+https://github.com/nomnompom-bee/wh40k-foundry/releases/latest/download/system.json
+Development
+This project is in early alpha. Feedback, suggestions and bug reports are welcome.
 
-- Clickable stratagems
+AI-assisted development has helped make the project workload more manageable.
 
-
-Development roadmap
-Terrain tools, deployment zones, tactical overlays, assisted combat.
+This is an unofficial fan project and is not affiliated with or endorsed by Games Workshop or Foundry Gaming.
