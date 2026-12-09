@@ -33,6 +33,4 @@ https://github.com/nomnompom-bee/wh40k-foundry/releases/latest/download/system.j
 Development
 This project is in early alpha. Feedback, suggestions and bug reports are welcome.
 
-AI-assisted development has helped make the project workload more manageable.
-
 This is an unofficial fan project and is not affiliated with or endorsed by Games Workshop or Foundry Gaming.
