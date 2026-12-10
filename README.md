@@ -1,10 +1,10 @@
-# Warhammer 40K for Foundry VTT
+Grimdark Wargaming System
 
-**Unofficial 11th-edition tabletop system · v0.1.26 · Early Alpha**
+Early Alpha | Foundry VTT
 
-A community fan project designed to make miniature wargaming more accessible through Foundry Virtual Tabletop. The aim is to preserve the traditional tabletop experience while reducing repetitive preparation and bookkeeping, helping newcomers learn the game and allowing existing players to enjoy remote battles with friends.
+An independent tabletop wargaming system for Foundry VTT, designed for grimdark science-fiction warfare and compatibility with Warhammer 40,000 gameplay mechanics.
 
-This system is built around manual play. Players make tactical decisions, roll dice and resolve rules themselves; the system provides tools to organise armies and manage the battlefield.
+Originally developed as a personal project for me and my friends, this system aims to make tabletop warfare more accessible.
 
 ## Features
 
